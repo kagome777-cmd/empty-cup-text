@@ -3,6 +3,12 @@
 Writes the empty coffee cup's 3 PM text message to its owner to /output/entry.txt.
 The LINE string is the entry and must stay byte-for-byte identical;
 only this header comment may change.
+
+The joke: the cup opens with "u up?" like a late-night text, then
+admits it is empty — and the punchline is that it used to be full of
+potential, as if the cup itself once had dreams. The line is 62 characters,
+inside the 160-character limit, and is written with no trailing
+newline so the file holds exactly one line.
 """
 import os
 
